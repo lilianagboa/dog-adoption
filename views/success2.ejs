@@ -1,0 +1,15 @@
+<%- include('./partials/head.ejs') %>
+<%- include('./partials/nav.ejs') %>
+
+<% if (deleted) { %>
+    
+    <p>Dog successfully adopted 🐶</p>
+    <p>You will be redirected shortly...</p>
+
+<script>
+    setTimeout(() => {
+        window.location.href = '/';
+    }, 3000);
+</script>
+
+<% } %>

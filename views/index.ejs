@@ -1,0 +1,40 @@
+<html lang = "en">
+
+<%- include('./partials/head.ejs') %>
+
+
+<body> 
+
+   <%- include('./partials/nav.ejs') %>
+
+<div class="about content"> 
+    <h2> Welcome to Dog Adoption! </h2>
+    <p> We are a non-profit organization dedicated to finding loving homes for dogs in need. Our mission is to connect potential adopters with dogs that are looking for a forever home. Whether you're looking for a playful puppy or a loyal companion, we have a wide variety of dogs available for adoption. Browse our website to see our current dogs available for adoption and learn more about our organization. Thank you for considering adopting a dog and giving them a second chance at happiness! </p>
+    <p> Take a look at these friendly faces and register for adoption ... </p>
+
+<div class="listed-dogs">
+<h2> Registered Dogs ... </h2>
+
+    <% if (details.length > 0) { %> 
+        <% details.forEach (details => { %> 
+            <div class="dog">
+            <h3 class="name">  <%= details.name %> </h3>
+            <h3 class="id">  <%= details.id %> </h3>
+            <p class="'description"> <%= details.description %> </p>
+            </div>
+        <% }) %>
+    <% } else { %>
+        <p> There are currently no dogs registered for adoption. Please check back later! </p>
+    <% } %> 
+</div>
+
+    <button> <a href="/register"> Register a dog  </a></button>
+    <button> <a href="/adopt"> Adopt a dog </a></button>
+
+</div>
+
+</body>
+
+<%- include('partials/footer') %>
+
+</html> 

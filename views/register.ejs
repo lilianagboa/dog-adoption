@@ -1,0 +1,22 @@
+<html lang = "en">
+
+<%- include('./partials/head.ejs') %>
+
+<%- include('./partials/nav.ejs') %>
+
+<div class="register-form"> 
+    <h1 class="title"> Register for adoption! </h1>
+   <form action="/register" method="POST">
+        <label for="name"> Dog's name: </label>
+        <input type="text" id="name" name="name" required> <br> 
+
+        <label for="description"> Please provide a brief decription as to why you want to register for a dog adoption and what animal would best suit your lifestyle. </label> <br> 
+        <textarea id="description" name="description" required> </textarea> <br> 
+
+        <button type="submit" class="submit-btn"> Submit registration </button>
+    </form>
+</div>
+
+<%- include('partials/footer') %>
+
+</html>

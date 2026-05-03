@@ -1,0 +1,11 @@
+<%- include('./partials/head.ejs') %>
+<%- include('./partials/nav.ejs') %>
+
+<h2>Thank you for registering!</h2>
+<p>You will be redirected shortly...</p>
+
+<script>
+    setTimeout(() => {
+        window.location.href = '/';
+    }, 3000);
+</script>
